@@ -1,7 +1,26 @@
 {
-  "updated": "2026-11-23T19:46:47.793722+00:00",
+  "updated": "2026-11-24T19:17:43.742062+00:00",
   "note": "Candidatos RSS no verificados salvo indicacion expresa.",
   "contests": [
+    {
+      "id": "web-6bfa4028987de828",
+      "name": "Altea convoca el concurso fotográfico del 40º Castell de l'Olla con 1.000 euros en premios - Marina Baixa Digital",
+      "organizer": "Pendiente de confirmar",
+      "category": "Fotografía · Pendiente de verificar",
+      "prize": null,
+      "currency": "EUR",
+      "fee": null,
+      "deadline": "",
+      "score": null,
+      "status": "nuevo",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQmlzNV9QZ0NERVE3S0JmeFdQY056d3FNUFdHVm4wV1QyQXZNM20tODlaZVREcHBQVnoxZndFWFQxMWVIbW0wX2FDM005V0FSSWxIVEtCd01jVThvUHZzNVR0dXdPRTFVblJCYVRnMHRoWl9XaU1NczZ0Yzh3dGMxWTdoelRxTk9ZT2gyY2dpbGY0NWtCQUxkRUdjbUlod1FDTG1qSUhpcWt0aHRweHI1ZG5yblFEUG51dHMtbmVmWXZMWjRrYVE?oc=5",
+      "rules": "Noticia detectada por RSS. Verifica la convocatoria y las bases oficiales antes de inscribirte.",
+      "restrictions": "Sin verificar: edición, IA, autoría y derechos de imagen.",
+      "calendar": "Sin verificar: fecha de cierre, fallo y entrega de premios.",
+      "opinion": "Pendiente de verificar en las bases oficiales.",
+      "review": "pendiente",
+      "discovered": "2026-11-24"
+    },
     {
       "id": "web-9e1f1d5038d81549",
       "name": "Montilla convoca el Concurso de Fotografía Turística Premio Unicornio, con 2.000 euros en premios - Diario Córdoba",
