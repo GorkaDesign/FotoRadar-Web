@@ -1,7 +1,26 @@
 {
-  "updated": "2026-11-26T18:04:08.644701+00:00",
+  "updated": "2026-11-27T17:47:50.063640+00:00",
   "note": "Candidatos RSS no verificados salvo indicacion expresa.",
   "contests": [
+    {
+      "id": "web-2d6302ba3c451875",
+      "name": "1.800 euros en premios para descubrir nuevas miradas en el I Concurso de Fotografía José Gestal 'Cardoña' - ACoruñaXa",
+      "organizer": "Pendiente de confirmar",
+      "category": "Fotografía · Pendiente de verificar",
+      "prize": null,
+      "currency": "EUR",
+      "fee": null,
+      "deadline": "",
+      "score": null,
+      "status": "nuevo",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZnlTR19oMHJmaklYcVVuZDdrLWpzLWVfdEtyMjhjTllZT3k1WkNmalJxWGVjc0UwUWxNR1BMTnRhVTNqVjBEck9jd3k4Z0Y0aUFTeHJGdFNwcVBraE45NXJWWW5wRnktTmNxTXgtWkw5X291UEd4VjFjbkNMQzZNOFRqQUxialJrSzJYWWZkaFg5bC1RaEdOcHNDa29qcUxfWEU0dTgwN2R5aE1UTnNTNy1BX3JsN0drWXA2a242Zm1kaU14QTV6YVN2OWJndi16QUM4X2xybnM?oc=5",
+      "rules": "Noticia detectada por RSS. Verifica la convocatoria y las bases oficiales antes de inscribirte.",
+      "restrictions": "Sin verificar: edición, IA, autoría y derechos de imagen.",
+      "calendar": "Sin verificar: fecha de cierre, fallo y entrega de premios.",
+      "opinion": "Pendiente de verificar en las bases oficiales.",
+      "review": "pendiente",
+      "discovered": "2026-11-27"
+    },
     {
       "id": "web-6bfa4028987de828",
       "name": "Altea convoca el concurso fotográfico del 40º Castell de l'Olla con 1.000 euros en premios - Marina Baixa Digital",
