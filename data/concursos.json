@@ -1,7 +1,26 @@
 {
-  "updated": "2026-11-27T17:47:50.063640+00:00",
+  "updated": "2026-11-28T16:35:25.769441+00:00",
   "note": "Candidatos RSS no verificados salvo indicacion expresa.",
   "contests": [
+    {
+      "id": "web-c063f2f82547be4f",
+      "name": "III concurso de fotografía micológica de Pozuelo: 500 euros para la mejor imagen de setas - Pozuelo IN",
+      "organizer": "Pendiente de confirmar",
+      "category": "Fotografía · Pendiente de verificar",
+      "prize": null,
+      "currency": "EUR",
+      "fee": null,
+      "deadline": "",
+      "score": null,
+      "status": "nuevo",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObzNaNThseWJGbHljTWJfdzZIOWh5VFpWQkM4ZWpUbnVKYVVEZzkxV2ItbjhJc2hScFpNVV9SeERSYzVYd21vLS1FMzJJY205ak5sTUJnTXF0SndYZHhYYTNZdDVOemR6Tzd0Zy1aVXNHRUJtM2ZvUXFkc0NHY3RFdWpoUmZhWG5HNERIMHQ3dmo2Q192VDhQT0dUWF9keTVQNGRCX0dBY2xqZ240aGJ4Y0tIZktNUlc4SFpwXzZuMk0yUGJfSVE?oc=5",
+      "rules": "Noticia detectada por RSS. Verifica la convocatoria y las bases oficiales antes de inscribirte.",
+      "restrictions": "Sin verificar: edición, IA, autoría y derechos de imagen.",
+      "calendar": "Sin verificar: fecha de cierre, fallo y entrega de premios.",
+      "opinion": "Pendiente de verificar en las bases oficiales.",
+      "review": "pendiente",
+      "discovered": "2026-11-28"
+    },
     {
       "id": "web-2d6302ba3c451875",
       "name": "1.800 euros en premios para descubrir nuevas miradas en el I Concurso de Fotografía José Gestal 'Cardoña' - ACoruñaXa",
