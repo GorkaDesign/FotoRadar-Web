@@ -1,7 +1,26 @@
 {
-  "updated": "2026-12-07T21:20:25.012419+00:00",
+  "updated": "2026-12-08T19:58:51.947706+00:00",
   "note": "Candidatos RSS no verificados salvo indicacion expresa.",
   "contests": [
+    {
+      "id": "web-cd56d936e2cc3043",
+      "name": "La Reserva de Os Ancares Lucenses convoca su IX Concurso de Fotografía con premios de hasta 800 euros - LugoXa",
+      "organizer": "Pendiente de confirmar",
+      "category": "Fotografía · Pendiente de verificar",
+      "prize": null,
+      "currency": "EUR",
+      "fee": null,
+      "deadline": "",
+      "score": null,
+      "status": "nuevo",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONlNid05hNmxmNlRKRHNUeXhtQUNlMWtFSmVQR01Pejg4T09hSEdseERPMmZFQjlzNFIybVZHbTRxOWJiUHhlN2FWQTdPbWdDOFZfdndpSlpST3J1dkxpd1pYSkdsbXExRGh2NFRaUzZYQVoyT3BRX0h4N0pOc0I2bzh5aURnNlVXbkNfV29rUUJ1c28tMmRqcHhMTURBSnM3YWplMVN6QTMyRzEzbUVzMXZEc3luQjRGaWdwOGpFRThuWmtvWTRMNE1HX3FyWmt1VUE?oc=5",
+      "rules": "Noticia detectada por RSS. Verifica la convocatoria y las bases oficiales antes de inscribirte.",
+      "restrictions": "Sin verificar: edición, IA, autoría y derechos de imagen.",
+      "calendar": "Sin verificar: fecha de cierre, fallo y entrega de premios.",
+      "opinion": "Pendiente de verificar en las bases oficiales.",
+      "review": "pendiente",
+      "discovered": "2026-12-08"
+    },
     {
       "id": "web-c063f2f82547be4f",
       "name": "III concurso de fotografía micológica de Pozuelo: 500 euros para la mejor imagen de setas - Pozuelo IN",
