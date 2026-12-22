@@ -1,7 +1,26 @@
 {
-  "updated": "2026-12-21T17:30:12.001774+00:00",
+  "updated": "2026-12-22T15:30:44.651374+00:00",
   "note": "Candidatos RSS no verificados salvo indicacion expresa.",
   "contests": [
+    {
+      "id": "web-d7ce64e501c6067c",
+      "name": "Donativo de 300 euros para los albergues de Tineo y Borres: el ganador del concurso fotográfico sobre el Camino Santiago dona el premio a la asociación convocante para dedicar a arreglos - L",
+      "organizer": "Pendiente de confirmar",
+      "category": "Fotografía · Pendiente de verificar",
+      "prize": null,
+      "currency": "EUR",
+      "fee": null,
+      "deadline": "",
+      "score": null,
+      "status": "nuevo",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3MzME1EajBuRjB5U2xoUm5qT0JOMVl3enFiOUx5VkZaSy1GOVRZUE9BWWVYSkM1a252bXdySjk5MEJBT1VZOGVPMmw2b3F2WlN4bzBLUXlpeHVReE5wNUZMZXQyb2owOWZsZXVKQjNxN2FWZm9ndFdVQWhrbEhGWDJkdUR5bWlNZzQ4T1c3SnhReGJrNG80ajRLc9IBoAFBVV95cUxOR1AxcmRJUVBFLVpScGhzYlFaSkxKZ2ZhZ2hDVWptQVVEeHZHYlpfNWJkVjRicjZDWWQ2VjQtSENXdXZQZ1U1bklNSW1uYUpKcG5WbEEwcUdUaGxoY0NOdUktbGNTTTl3NkRpbXJtT3MzQXA2T1h6OV92T0otTWJYSnAxaGxJVXFjRWRHWG9TVlFVQ1JyWnV0YWNTU19Ed0dJ?oc=5",
+      "rules": "Noticia detectada por RSS. Verifica la convocatoria y las bases oficiales antes de inscribirte.",
+      "restrictions": "Sin verificar: edición, IA, autoría y derechos de imagen.",
+      "calendar": "Sin verificar: fecha de cierre, fallo y entrega de premios.",
+      "opinion": "Pendiente de verificar en las bases oficiales.",
+      "review": "pendiente",
+      "discovered": "2026-12-22"
+    },
     {
       "id": "web-cd56d936e2cc3043",
       "name": "La Reserva de Os Ancares Lucenses convoca su IX Concurso de Fotografía con premios de hasta 800 euros - LugoXa",
